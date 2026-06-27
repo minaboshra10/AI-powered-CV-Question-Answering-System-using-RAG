@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+
+# Vector Database
+chroma_db/
+
+# Local Models
+models/
+
+# Data Files
+data/
+
+# VS Code
+.vscode/
+
+# Environment Variables
+.env
